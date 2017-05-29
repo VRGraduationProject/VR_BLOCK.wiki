@@ -13,4 +13,7 @@
  - Our app is expected to improve the space perception ability and creativity by stacking the blocks.
  - Kids are concentraited easily because it is a game. 
 #### 5. Game objective
- - User should stack cube looking some slices of block
+ - User should stack cube looking some slices of block.
+ - If user builds cube correctly, stage is cleared.
+ - Stages are composed with three levels.
+ - If all level are cleared, game is done.
