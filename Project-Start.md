@@ -12,7 +12,7 @@
 
 ## Mobile
 - Before excuting the project, pc and smartphone are connected with each other 
-   ![](https://cloud.githubusercontent.com/assets/28917559/26550716/ffb43f84-44b9-11e7-8e4b-1ac8e311dc55.png)
+   ![](https://cloud.githubusercontent.com/assets/28917559/26550701/ef7d21f8-44b9-11e7-8bd6-78da147a00c9.png)
 - Also, smartphone are connected with gear vr
 
 ## Joystick
