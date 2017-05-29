@@ -19,8 +19,5 @@
  - If all level are cleared, game is done.
 
 ## Environment setting
- #### 1. 
- #### 2.
- #### .
-#### .
-#### . 
+ - Gear VR apps in the form of APK files that are not registered in the store must be included in the build to include a signature file that can be obtained from the Oculus Developer Center.
+ - 
