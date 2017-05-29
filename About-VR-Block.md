@@ -19,6 +19,7 @@
  - If all level are cleared, game is done.
 
 ## Environment setting
+ #### 1. Installation
  - Gear VR apps in the form of APK files that are not registered in the store must be included in the build to include a signature file that can be obtained from the Oculus Developer Center.
  - In your Google Play Store, write down your device's Device ID with an app that can verify your Device ID, such as https://play.google.com/store/apps/details?id=com.redphx.deviceid
  - Log in at https://developer.oculus.com/osig/ on the Oculus website and write down your Device ID.
