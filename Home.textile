@@ -1,7 +1,7 @@
 # Welcome to the VR_CUBE wiki!
 
 ### Outline
-- Environment >        : Visual Studio, Unity, Gear VR, joystick pad
-- Team         >>       : 왕규봉, 최지영, 김광선
-- Development peoriod>> : 
-- Description         >>>>: 
+- Environment         : Visual Studio, Unity, Gear VR, joystick pad
+- Team                : 왕규봉, 최지영, 김광선
+- Development peoriod : 2016.04.01 ~ 2016.12.06
+- Description         : 
