@@ -10,9 +10,9 @@ Social phenomenon in Korea
 A rapidly aging population and low birth rate
 Only 1 child : “A Gold kid” like a prince and princess
 Parents want to do the best for their children.
-• The educational industry is steadily growing
-• The size of VR market is increasing
-• The continuous development of game industry
+- The educational industry is steadily growing
+- The size of VR market is increasing
+- The continuous development of game industry
    
 ### 5. Description        
  - This is an Educational VR game for elementry school students. 
