@@ -1,25 +1,25 @@
-# about VR Block  
+# Introduction  
 
 ## Project Outline
-#### 1. Environment          
+### 1. Environment          
  - Visual Studio, Unity 3D, Samsung Gear VR, Android Studio, joystick pad
-#### 2. Team                
+### 2. Team                
  - 왕규봉, 최지영, 김광선
-#### 3. Development peoriod
+### 3. Development peoriod
  - 2016.04.01 ~ 2016.12.06
-#### 4. Description        
+### 4. Description        
  - This is an Educational VR game for elementry school students. 
  - Player can look virtual world with VR and control with joystick pad. 
  - Our app is expected to improve the space perception ability and creativity by stacking the blocks.
  - Kids are concentraited easily because it is a game. 
-#### 5. Game objective
+### 5. Game objective
  - User should stack cube looking some slices of block.
  - If user builds cube correctly, stage is cleared.
  - Stages are composed with three levels.
  - If all level are cleared, game is done.
 
 ## Environment setting
- #### 1. Installation
+ ### 1. Installation
  - Gear VR apps in the form of APK files that are not registered in the store must be included in the build to include a signature file that can be obtained from the Oculus Developer Center.
  - In your Google Play Store, write down your device's Device ID with an app that can verify your Device ID, such as https://play.google.com/store/apps/details?id=com.redphx.deviceid
  - Log in at https://developer.oculus.com/osig/ on the Oculus website and write down your Device ID.
