@@ -28,9 +28,3 @@ Parents want to do the best for their children.
  - If user builds cube correctly, stage is cleared.
  - Stages are composed with three levels.
  - If all level are cleared, game is done.
-
-### 7. Used API
-- Changing the prefabs as desired
-  [Assets] -> [Prefab] -> [Inspector] -> [Materials]
-- Changing the perspective of Camera
-  [Assets] -> [OVR] -> [Prefabs]
