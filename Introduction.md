@@ -1,6 +1,7 @@
 # Introduction  
 ### 1. Environment          
  - Visual Studio, Unity 3D, Samsung Gear VR, Android Studio, joystick pad
+ - Smartphone galaxy 7(edge 7)~
 
 ### 2. Team                
  - 왕규봉, 최지영, 김광선
