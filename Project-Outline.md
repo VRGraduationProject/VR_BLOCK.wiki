@@ -2,7 +2,7 @@
 
 ### Outline
 #### 1. Environment          
- - Visual Studio, Unity, Gear VR, joystick pad
+ - Visual Studio, Unity 3D, Samsung Gear VR, Android Studio, Joystick pad
 #### 2. Team                
  - 왕규봉, 최지영, 김광선
 #### 3. Development peoriod
