@@ -1,2 +1,2 @@
-#Welcome to the VR_CUBE wiki!
+# Welcome to the VR_CUBE wiki!
 
