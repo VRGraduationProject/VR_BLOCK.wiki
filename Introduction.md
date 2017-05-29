@@ -1,6 +1,4 @@
 # Introduction  
-
-## Project Outline
 ### 1. Environment          
  - Visual Studio, Unity 3D, Samsung Gear VR, Android Studio, joystick pad
 ### 2. Team                
