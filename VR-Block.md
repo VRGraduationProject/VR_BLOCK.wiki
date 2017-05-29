@@ -30,3 +30,5 @@
  - The mobile platform is the target platform, and the texture is set to ETC2.
  - After build, move to mobile and install / run APK.
  - If you get a security error, the OSIG file is wrong.
+ ### 2. Start projcet
+ - 
