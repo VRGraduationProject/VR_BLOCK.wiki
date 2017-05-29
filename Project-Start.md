@@ -7,7 +7,7 @@
 - You should change the platform "Android"
    Texture Compression - ETC2(GLES 3.0) select
    Build System - Internal(Default)  
-   ![](https://cloud.githubusercontent.com/assets/28917559/26550716/ffb43f84-44b9-11e7-8e4b-1ac8e311dc55.png)
+   ![](https://cloud.githubusercontent.com/assets/28917559/26551033/9cc6b440-44bb-11e7-8655-02e125cf416c.png)
 - Then, Build and Run
 
 ## Mobile
