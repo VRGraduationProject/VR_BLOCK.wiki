@@ -1,6 +1,6 @@
-# VR 
+# Introduction of VR CUBE ! 
 
-### Outline
+## Outline
 #### 1. Environment          
  - Visual Studio, Unity 3D, Samsung Gear VR, Android Studio, joystick pad
 #### 2. Team                
@@ -17,3 +17,10 @@
  - If user builds cube correctly, stage is cleared.
  - Stages are composed with three levels.
  - If all level are cleared, game is done.
+
+## Environment setting
+ #### 1. 
+ #### 2.
+ #### .
+#### .
+#### . 
