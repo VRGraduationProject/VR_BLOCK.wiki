@@ -12,4 +12,4 @@
 
 
 ## Using joystick(Xiaomi) description
-![](https://cloud.githubusercontent.com/assets/28917559/26551221/57a8b0e2-44bc-11e7-8f5d-e933b2014549.PNG)
+![](https://cloud.githubusercontent.com/assets/28917559/26551310/d9b67f56-44bc-11e7-95bf-ba224e955ce8.png)
